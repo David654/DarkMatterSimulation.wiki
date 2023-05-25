@@ -8,6 +8,8 @@ This simulation was written in Java and OpenGL as an API.
 # Physics
 The basis of the entire simulation is the Newton's law of universal gravitation and Newton's second law. Calculation of objects' positions and velocities is performed using Leapfrog integration.
 
+$F=G\frac{M_{1}M_{2}}{r^{2}}=ma$
+
 ![img 31](https://github.com/David654/DarkMatterSimulation/assets/46841392/de1ce2a4-57d3-4a97-ac71-8298fa218f24)
 
 # 3D Graphics
